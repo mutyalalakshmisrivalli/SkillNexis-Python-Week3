@@ -1,0 +1,3 @@
+Python is a popular programming language.
+It is easy to learn and use.
+Python is useful for AI and Data Science.

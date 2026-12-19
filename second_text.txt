@@ -1,0 +1,2 @@
+This is the second sample text file.
+It is used to practise file merging.
